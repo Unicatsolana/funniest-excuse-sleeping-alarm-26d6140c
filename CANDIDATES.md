@@ -1,75 +1,72 @@
-# Candidates — Funniest Excuse for Sleeping Through Your Alarm
+# Funniest Excuse for Sleeping Through Your Alarm — fresh candidates
 
-Scoring (RULES.txt): gate /output/entry.txt UTF-8 1-140 chars. Judge pairwise,
-in order: (1) excuse for sleeping through an alarm, funny, off-subject loses;
-(2) bigger laugh, setup-payoff lands fast; (3) fresh/specific, not stock dead
-phone or broken alarm; (4) mutterable half asleep, believable detail;
-(5) no wasted words, one short line. Shock value alone does not count.
+Scoring: on-subject funny excuse first; fast setup-payoff laugh; fresh/specific, no stock dead phone/broken alarm; mutterable half-asleep with believable detail; no wasted words. Gate: 1-140 chars.
 
-Written fresh this session. Prep guidance used only for mechanism direction
-(misheard-sound and thumb families ranked top; route to payoff must be tight).
+## Family A: alarm misheard as kitchen appliance
+1. My alarm rang, I thought it was the microwave, and waited in bed for my breakfast to be ready.
+2. Sorry, my alarm sounded like the kettle, so I lay there waiting for someone to make tea.
+3. I heard my alarm, thought the toast was done, and stayed in bed for butter that never came.
+4. My alarm beeped like the oven timer, so I rolled over to let myself finish baking.
+5. Sorry, I mistook my alarm for the microwave and kept waiting for it to say my food was done.
+6. My alarm went off and I thought the coffee was ready, so I waited for it to bring itself.
+7. I heard the alarm as a fridge door left open and decided that was tomorrow-me's problem.
+8. Sorry, my alarm sounded like a delivery buzzer, so I waited in bed for me to arrive.
 
-## A. Alarm misheard as a household sound
-1. I heard beeping, assumed the microwave was done, and stayed in bed waiting for my leftovers to be served.
-2. My alarm beeped, I thought the microwave was done, and I lay there waiting for someone to bring my food.
-3. Half asleep, I filed the beeping under "microwave" and waited in bed for dinner to come to me.
-4. The beeping sounded like the dryer finishing, so I stayed put waiting for the laundry to fold itself.
-5. I mistook my alarm for the kettle and lay there politely waiting for tea nobody was making.
-6. It beeped like a reversing truck, so I stayed in bed and let it park without me.
-7. I heard the alarm as the dishwasher finishing and figured the dishes could unload themselves.
-8. The beeping sounded like a game show timer, so I stayed in bed as the contestant who lost.
+## Family B: thumb / phone muscle memory
+9. Sorry, my alarm went off and my thumb answered it like a phone call, then hung up on morning.
+10. My thumb hit snooze before my brain got the meeting invite, and nobody sent minutes.
+11. I swiped my alarm away like a notification from an app I already hate.
+12. Sorry, my hand solved the alarm puzzle in my sleep and won us both another hour.
+13. My alarm rang and my thumb treated it like a text from my ex: read, ignored, rolled over.
+14. I turned my alarm off with one eye closed, which honestly should count as a skill.
+15. Sorry, my finger found snooze by touch, like it had been training for this all night.
+16. My alarm went off, I double-tapped it like a photo, and liked sleeping more.
 
-## B. Body part betrays the rest
-9. My thumb dismissed the alarm and reported me awake while the rest of me never got the memo.
-10. The app asked "are you up?" and my thumb lied for both of us.
-11. One thumb woke up, tapped "I'm awake," and clocked out; the rest of me slept in.
-12. My hand silenced the alarm in my sleep like it had its own shift schedule.
-13. My thumb passed the awake-check. The rest of me failed the morning.
-14. Half asleep, my finger found snooze by muscle memory and my brain never even clocked in.
-15. My arm reached out, killed the alarm, and tucked itself back in like nothing happened.
+## Family C: dream negotiation / dream bureaucracy
+17. I heard the alarm, negotiated snooze in my dream, and my dream self signed for nine more minutes.
+18. Sorry, in my dream I already got up, showered, and left, so real me stayed to hold the bed.
+19. My alarm became a fire drill in my dream and I passed by staying perfectly still.
+20. I dreamed I answered the alarm, so my brain marked the task complete and clocked out.
+21. Sorry, my dream boss gave me the morning off and I was too polite to argue.
+22. The alarm rang inside my dream, so I moved apartments in the dream instead of waking up.
+23. I heard it, dreamed I was already late, and decided panic could wait until I was awake.
+24. Sorry, I snoozed in a dream where snoozing was my job, and I take work seriously.
 
-## C. Half-asleep negotiation
-16. I told the alarm "in a minute" out loud, like it could hear me, then slept two more hours.
-17. I negotiated with my alarm at 6 a.m. and somehow lost to a beeping rectangle.
-18. Half asleep, I promised the alarm I'd get up after this song. There was no song.
-19. I said "yeah, yeah, coming" to the alarm and rolled over like I'd already arrived.
-20. My brain heard the alarm, called it a suggestion, and went back to the meeting.
-21. I woke up just long enough to decide the alarm was being dramatic.
+## Family D: pet / household accomplice
+25. My alarm went off, my cat sat on it, and I respected the new snooze button's decision.
+26. Sorry, the dog heard my alarm, sighed louder than me, and we voted to stay.
+27. My alarm rang, my cat stepped on my face, and I took that as a second opinion.
+28. I woke to the alarm, the cat was asleep on my chest, and moving felt legally complicated.
+29. Sorry, my alarm scared the cat onto my pillow, and then we both needed recovery time.
+30. The alarm went off, my dog brought me a sock, and the meeting clearly had a new agenda.
 
-## D. Prep that backfired
-22. I put the phone across the room, marched over, silenced it, and marched back like a trained seal.
-23. I set the alarm an hour early as a trick, then spent that hour sleeping smugly.
-24. I laid out running clothes last night; they watched me sleep till nine.
-25. I drank a full glass of water so I'd have to get up. My bladder negotiated.
-26. I opened the curtains for sunrise. Sunrise showed up, saw me, and left.
-27. I set five alarms five minutes apart and slept through the whole concert.
+## Family E: body / pillow betrayal
+31. I woke up, turned the alarm off like a pro, then my pillow filed an appeal and won.
+32. Sorry, I sat up for the alarm, my blanket negotiated, and horizontal won by landslide.
+33. My alarm rang, I opened one eye, and that eye immediately resigned.
+34. I heard the alarm, stood up in my mind, and my body filed for an extension.
+35. Sorry, I got up, walked to the bathroom in my head, and my legs never got the memo.
+36. My alarm did its job. My spine simply chose the floor show over the morning show.
+37. I woke up exactly on time, then blinked for forty minutes by accident.
+38. Sorry, I heard the alarm and my bones voted unanimously for one more dream.
 
-## E. Dream did the morning for me
-28. I dreamed I'd already showered and left, so waking up felt like a rerun I could skip.
-29. In my dream I was at my desk, so my body clocked out and slept through the real alarm.
-30. I dreamed I explained I'd be late, and woke up thinking the excuse had been delivered.
-31. Dream-me got dressed and made coffee; real-me stayed in bed holding the receipt.
+## Family F: time / calendar confusion
+39. My alarm said 7, my brain said Sunday, and Sunday had the better lawyer.
+40. Sorry, I thought the alarm was a reminder for yesterday, so I proudly ignored it on time.
+41. I heard the alarm, checked the time through one eyelid, and math lost.
+42. My alarm went off an hour early in my head, so I gave that hour back to sleep.
+43. Sorry, I set the alarm for the person I planned to be, and she did not show up.
+44. The alarm rang, I thought it was tonight's alarm rehearsing, and applauded from bed.
 
-## F. Household / animal sabotage
-32. The cat sat on my phone, muffled the alarm with her belly, and purred me back under.
-33. My partner turned off my alarm thinking it was theirs, then apologized in their sleep.
-34. The radiator clicks all night, so when the alarm joined in I thought the house was talking.
-35. My roommate heard my alarm, assumed I was up, and took the shower for forty minutes.
+## Finalists (explicit "alarm", tight payoff)
+F1. Sorry, my alarm went off and my thumb answered it like a phone call, then hung up on morning.
+F2. My alarm rang, I thought it was the microwave, and waited in bed for my breakfast to be ready.
+F3. I heard the alarm, negotiated snooze in my dream, and my dream self signed for nine more minutes.
+F4. My alarm went off, my cat sat on it, and I respected the new snooze button's decision.
+F5. I woke up, turned the alarm off like a pro, then my pillow filed an appeal and won.
 
-## G. Body / environment
-36. I slept on my arm till it went numb and couldn't feel the phone buzzing under it.
-37. Rain hammered the window so nicely my brain filed the alarm under weather.
-38. I had earplugs in for my partner's snoring and slept through the alarm and breakfast.
-39. My eyes opened, saw 6:00, and closed like elevator doors.
-40. The melatonin gummy hit like a tranquilizer and I slept through two alarms and a text.
-41. Construction started at seven; I slept through drills, hammers, and my own alarm like a local.
-42. My smartwatch buzzed, I tapped it like a game, and it congratulated me on my sleep.
-43. I told my voice assistant "five more minutes" and she politely ruined my morning.
-44. The alarm rang through my earbuds, which were in the case, in my bag, in the hallway.
-
-## Finalists (tightest payoff, explicit alarm excuse, fresh detail)
-- A2: My alarm beeped, I thought the microwave was done, and I lay there waiting for someone to bring my food.
-- B10: The app asked "are you up?" and my thumb lied for both of us.
-- B9: My thumb dismissed the alarm and reported me awake while the rest of me never got the memo.
-- A5: I mistook my alarm for the kettle and lay there politely waiting for tea nobody was making.
-- C17: I negotiated with my alarm at 6 a.m. and somehow lost to a beeping rectangle.
+## Codex read-only round (vs S1 dead phone, S2 alarm did not go off, S3 snooze-in-dream)
+Ranking: 1 F2 microwave, 2 F4 cat snooze button, 3 F1 thumb answered call, 4 F3 dream signed snooze, 5 F5 pillow appeal, 6 S3, 7 S1, 8 S2.
+Verdict: F2 clearly beats all three stock benchmarks; flag: "to be ready" is word-waste.
+Decision: PAKAI F2, trimmed per flag.
+Selected line: My alarm rang, I thought it was the microwave, and waited in bed for my breakfast.
